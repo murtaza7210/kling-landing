@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kling — The Art of Blend</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── LOADER ─────────────────────────────────── -->
+  <div id="loader">
+    <div class="loader-brand">KLING</div>
+    <div id="loader-bar-wrap">
+      <div id="loader-bar"></div>
+    </div>
+    <div id="loader-percent">0%</div>
+  </div>
+
+  <!-- ── HEADER ─────────────────────────────────── -->
+  <header class="site-header">
+    <nav>
+      <a href="#" class="nav-logo">KLING</a>
+      <div class="nav-links">
+        <a href="#">Story</a>
+        <a href="#">Features</a>
+        <a href="#">Specs</a>
+        <a href="#" class="nav-cta">Order Now</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── HERO (standalone 100vh) ────────────────── -->
+  <section class="hero-standalone" id="hero">
+    <div class="hero-inner">
+      <span class="section-label">001 / The Blend Revolution</span>
+      <h1 class="hero-heading">
+        <span class="word">Pure</span>
+        <span class="word">Power.</span>
+        <span class="word word--accent">Refined.</span>
+      </h1>
+      <p class="hero-tagline">The Kling Blender — engineered for those<br>who demand more from every blend.</p>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ── CANVAS WRAP (fixed, full viewport) ────── -->
+  <div class="canvas-wrap" id="canvas-wrap">
+    <canvas id="canvas"></canvas>
+  </div>
+
+  <!-- ── DARK OVERLAY ───────────────────────────── -->
+  <div id="dark-overlay"></div>
+
+  <!-- ── MARQUEE ────────────────────────────────── -->
+  <div class="marquee-wrap" id="marquee-1" data-scroll-speed="-30">
+    <div class="marquee-text">PRECISION ENGINEERED &nbsp;·&nbsp; SILENCE REDEFINED &nbsp;·&nbsp; POWER UNLEASHED &nbsp;·&nbsp; PRECISION ENGINEERED &nbsp;·&nbsp; SILENCE REDEFINED &nbsp;·&nbsp;</div>
+  </div>
+
+  <!-- ── SCROLL CONTAINER ───────────────────────── -->
+  <div id="scroll-container">
+
+    <!-- 001 — POWER -->
+    <section class="scroll-section section-content align-left"
+             data-enter="5" data-leave="22" data-animation="slide-left">
+      <div class="section-inner">
+        <span class="section-label">002 / Performance</span>
+        <h2 class="section-heading">2,400W<br>of Raw Force</h2>
+        <p class="section-body">A motor built for professionals. Whether you're crushing ice, emulsifying sauces, or extracting nutrients — Kling delivers unrelenting power in total silence.</p>
+        <span class="section-note">Patent-pending QuietDrive™ Technology</span>
+      </div>
+    </section>
+
+    <!-- 002 — DESIGN -->
+    <section class="scroll-section section-content align-right"
+             data-enter="22" data-leave="40" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">003 / Design</span>
+        <h2 class="section-heading">Obsessively<br>Crafted</h2>
+        <p class="section-body">Six aerospace-grade blades arranged in a vortex geometry. Every curve, every edge — optimized in thousands of CFD simulations to achieve perfect blend consistency.</p>
+        <span class="section-note">Aerospace-grade titanium blades</span>
+      </div>
+    </section>
+
+    <!-- 003 — SILENCE -->
+    <section class="scroll-section section-content align-left"
+             data-enter="40" data-leave="57" data-animation="scale-up">
+      <div class="section-inner">
+        <span class="section-label">004 / Acoustics</span>
+        <h2 class="section-heading">Whisper<br>Quiet</h2>
+        <p class="section-body">At full power, Kling operates at just 55dB — quieter than a normal conversation. The enclosed acoustic chamber absorbs vibration before it ever reaches your kitchen.</p>
+        <span class="section-note">55dB at maximum RPM</span>
+      </div>
+    </section>
+
+    <!-- 004 — STATS (dark overlay) -->
+    <section class="scroll-section section-stats"
+             data-enter="56" data-leave="76" data-animation="stagger-up"
+             data-overlay-enter="54" data-overlay-leave="78">
+      <div class="stats-grid">
+        <div class="stat">
+          <div class="stat-value-wrap">
+            <span class="stat-number" data-value="28000" data-decimals="0">0</span>
+          </div>
+          <span class="stat-suffix">RPM</span>
+          <span class="stat-label">Maximum Speed</span>
+        </div>
+        <div class="stat">
+          <div class="stat-value-wrap">
+            <span class="stat-number" data-value="2.4" data-decimals="1">0</span>
+          </div>
+          <span class="stat-suffix">Liters</span>
+          <span class="stat-label">Total Capacity</span>
+        </div>
+        <div class="stat">
+          <div class="stat-value-wrap">
+            <span class="stat-number" data-value="55" data-decimals="0">0</span>
+          </div>
+          <span class="stat-suffix">dB</span>
+          <span class="stat-label">Operating Noise</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 005 — SMART CONTROL -->
+    <section class="scroll-section section-content align-right"
+             data-enter="74" data-leave="90" data-animation="rotate-in">
+      <div class="section-inner">
+        <span class="section-label">005 / Intelligence</span>
+        <h2 class="section-heading">Intuitively<br>Smart</h2>
+        <p class="section-body">Six preset blend programs. Adaptive torque sensing automatically adjusts speed mid-blend. One touch — perfect results, every single time.</p>
+        <span class="section-note">6 intelligent blend programs</span>
+      </div>
+    </section>
+
+    <!-- 006 — CTA -->
+    <section class="scroll-section section-cta align-left"
+             data-enter="88" data-leave="100" data-animation="clip-reveal"
+             data-persist="true">
+      <div class="section-inner">
+        <span class="section-label">006 / Own It</span>
+        <h2 class="section-heading">Ready to<br>Experience<br>Kling?</h2>
+        <p class="section-body">Limited first edition. Free shipping worldwide. 5-year warranty included.</p>
+        <a href="#" class="cta-button">Order Now — $349</a>
+        <span class="section-note">Ships within 5–7 business days</span>
+      </div>
+    </section>
+
+  </div><!-- /scroll-container -->
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
