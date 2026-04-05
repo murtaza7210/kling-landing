@@ -432,36 +432,93 @@ canvas {
 
 /* ─── MOBILE ─────────────────────────────────────────── */
 @media (max-width: 768px) {
+  /* Header */
   .nav-links { gap: 1.2rem; }
   .nav-links a:not(.nav-cta) { display: none; }
 
+  /* Hero */
+  .hero-standalone {
+    align-items: flex-end;
+    padding: 0 5vw 5vh;
+  }
   .hero-inner { max-width: 90vw; }
+  .hero-heading { font-size: clamp(2.4rem, 11vw, 4rem); }
+
+  /* Canvas — full width on mobile */
+  .canvas-wrap {
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+  }
+
+  /* Dark overlay — full gradient from bottom */
+  #dark-overlay {
+    background: linear-gradient(
+      to top,
+      rgba(0,0,0,0.95) 0%,
+      rgba(0,0,0,0.85) 35%,
+      rgba(0,0,0,0.2)  65%,
+      rgba(0,0,0,0.0)  100%
+    );
+  }
+
+  /* Text sections — anchor to bottom of screen */
+  .scroll-section {
+    top: auto;
+    bottom: 0;
+    align-items: flex-end;
+    padding-bottom: 6vh;
+  }
 
   .align-left,
-  .align-right,
-  .section-stats {
-    padding: 0 5vw;
+  .align-right {
+    padding: 0 5vw 0;
     padding-right: 5vw;
     justify-content: flex-start;
+    width: 100%;
   }
 
   .align-left .section-inner,
   .align-right .section-inner {
     max-width: 100%;
-    background: rgba(0,0,0,0.80);
-    padding: 1.5rem;
-    backdrop-filter: blur(6px);
+    width: 100%;
+  }
+
+  /* Smaller text so it fits without covering the product */
+  .section-heading {
+    font-size: clamp(1.8rem, 7vw, 2.8rem);
+  }
+
+  .section-cta .section-heading {
+    font-size: clamp(1.8rem, 7vw, 2.8rem);
+  }
+
+  .section-body {
+    font-size: 0.85rem;
+    max-width: 100%;
+  }
+
+  /* Stats — horizontal row at bottom */
+  .section-stats {
+    padding: 0 5vw 0;
+    padding-right: 5vw;
+    justify-content: flex-start;
+    width: 100%;
+    align-items: flex-end;
   }
 
   .stats-grid {
-    flex-direction: column;
-    gap: 2rem;
-    align-items: flex-start;
+    flex-direction: row;
+    gap: 6vw;
+    align-items: flex-end;
+    flex-wrap: wrap;
   }
 
-  .canvas-wrap { left: 0; }
+  .stat-number { font-size: clamp(2rem, 9vw, 3.5rem); }
 
-  #scroll-container { height: 600vh; }
+  #scroll-container { height: 700vh; }
 
+  .marquee-wrap { bottom: 3vh; }
   .marquee-text { font-size: clamp(3rem, 12vw, 5rem); }
 }
